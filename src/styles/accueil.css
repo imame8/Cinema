@@ -1,0 +1,4 @@
+@media (max-width: 600px) {
+    .navigation { gap: 1rem; padding: 1rem; }
+    .navigation a { font-size: 1.15rem; }
+}
